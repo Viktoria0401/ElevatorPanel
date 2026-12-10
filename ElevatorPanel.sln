@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElevatorPanel", "ElevatorPanel\ElevatorPanel.csproj", "{4FDA39E3-3192-4FCF-BBE7-F0E79B534644}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4FDA39E3-3192-4FCF-BBE7-F0E79B534644}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FDA39E3-3192-4FCF-BBE7-F0E79B534644}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FDA39E3-3192-4FCF-BBE7-F0E79B534644}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FDA39E3-3192-4FCF-BBE7-F0E79B534644}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03D5D22F-2F45-40DE-9C2B-A04EC2E03326}
+	EndGlobalSection
+EndGlobal
